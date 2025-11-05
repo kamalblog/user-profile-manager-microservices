@@ -1,0 +1,101 @@
+car-booking-system/
+   car-services:
+│
+├── src/
+│   ├── config/
+│   │   ├── db.js
+│   │   ├── swagger.js
+│   │   └── logger.js
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── seed/
+│   ├── services/
+│   ├── app.js
+│   └── server.js
+│
+├── tests/
+│   ├── auth.test.js
+│   ├── bookingFlow.test.js
+│   ├── bookingOverlap.test.js
+│   └── testHelpers.js
+│
+
+│
+├── .env
+├── .env.test
+├── schema.sql
+├── ER_Diagram.png
+├── package.json
+└── README.md
+
+
+
+
+
+
+   auth-service/
+│
+├── src/
+│   ├── config/
+│   │   ├── db.js
+│   │   ├── swagger.js
+│   │   └── logger.js
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── seed/
+│   ├── services/
+│   ├── app.js
+│   └── server.js
+│
+├── tests/
+│   ├── auth.test.js
+│   ├── bookingFlow.test.js
+│   ├── bookingOverlap.test.js
+│   └── testHelpers.js
+│
+
+│
+├── .env
+├── .env.test
+├── schema.sql
+├── ER_Diagram.png
+├── package.json
+└── README.md
+
+
+
+
+   booking-service/
+│
+├── src/
+│   ├── config/
+│   │   ├── db.js
+│   │   ├── swagger.js
+│   │   └── logger.js
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── seed/
+│   ├── services/
+│   ├── app.js
+│   └── server.js
+│
+├── tests/
+│   ├── auth.test.js
+│   ├── bookingFlow.test.js
+│   ├── bookingOverlap.test.js
+│   └── testHelpers.js
+│
+
+│
+├── .env
+├── .env.test
+├── schema.sql
+├── ER_Diagram.png
+├── package.json
+└── README.md
